@@ -13,6 +13,8 @@
 * [RAG-system](https://github.com/horizon338/RAG-system) project author.
 * [movie-project](https://github.com/horizon338/movie-project) project author.
 * [unity_game](https://github.com/horizon338/unity_game) project author.
+* [linkchat](https://github.com/horizon338/linkchat) project author.
+
 
 ---
 
